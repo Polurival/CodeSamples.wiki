@@ -1,3 +1,3 @@
-Useful Links
+**Useful Links**
 
-https://material.google.com/style/color.html
+Рекомендуемая палитра цветов - https://material.google.com/style/color.html
