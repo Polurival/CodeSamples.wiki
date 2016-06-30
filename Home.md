@@ -9,7 +9,7 @@ https://developer.android.com/training/index.html
 https://developer.android.com/guide/components/fragments.html
 
 ---------------------------------------------------------------------------
-Типы ресурсов
+Квалификаторы имен папок ресурсов
 https://developer.android.com/guide/topics/resources/providing-resources.html#%20AlternativeResources
 Выбор имен папок для ресурсов:
 https://developer.android.com/guide/practices/screens_support.html
