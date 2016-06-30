@@ -1,7 +1,12 @@
 **Useful Links**
 
-<b>Developer Android Training:</b>
+Developer Android Training:
 https://developer.android.com/training/index.html
+
+---------------------------------------------------------------------------
+
+Фрагменты:
+https://developer.android.com/guide/components/fragments.html
 
 ---------------------------------------------------------------------------
 
