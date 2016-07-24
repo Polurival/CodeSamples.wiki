@@ -67,6 +67,11 @@ https://developer.android.com/training/maps/index.html
 
 ---------------------------------------------------------------------------
 
+Android tutorial, TutorialAndroid Apache HTTP Client: Post, Download, Upload multipart:
+http://www.survivingwithandroid.com/2013/06/android-apache-http-client.html#sthash.vbnmmpOG.dpuf
+
+---------------------------------------------------------------------------
+
 Test Your App:
 https://developer.android.com/studio/test/index.html
 
