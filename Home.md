@@ -70,6 +70,9 @@ https://developer.android.com/training/maps/index.html
 Android tutorial, TutorialAndroid Apache HTTP Client: Post, Download, Upload multipart:
 http://www.survivingwithandroid.com/2013/06/android-apache-http-client.html#sthash.vbnmmpOG.dpuf
 
+Transmitting Network Data Using Volley:
+http://www.androidhive.info/2014/05/android-working-with-volley-library-1/
+
 ---------------------------------------------------------------------------
 
 Test Your App:
