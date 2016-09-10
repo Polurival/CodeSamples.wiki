@@ -65,6 +65,9 @@ https://developer.android.com/reference/android/content/BroadcastReceiver.html
 Google Map:
 https://developer.android.com/training/maps/index.html
 
+How to install Google Play Services on Genymotion Step by Step:
+https://inthecheesefactory.com/blog/how-to-install-google-services-on-genymotion/en
+
 ---------------------------------------------------------------------------
 
 Android tutorial, TutorialAndroid Apache HTTP Client: Post, Download, Upload multipart:
