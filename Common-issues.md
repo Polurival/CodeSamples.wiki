@@ -4,7 +4,10 @@ Developer Android Training:
 https://developer.android.com/training/index.html
 
 ---------------------------------------------------------------------------
+Small introduction how to use FRP principles with RxJava library in modern Android applications:
+http://slides.com/yaroslavheriatovych/frponandroid
 
+---------------------------------------------------------------------------
 Фрагменты:
 https://developer.android.com/guide/components/fragments.html
 
