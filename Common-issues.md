@@ -1,5 +1,8 @@
 **Useful Links**
 
+Сборник библиотек
+https://android-arsenal.com/
+
 Developer Android Training:
 https://developer.android.com/training/index.html
 
@@ -33,6 +36,9 @@ https://material.google.com/style/color.html
 
 Icons Generator:
 http://romannurik.github.io/AndroidAssetStudio/index.html
+
+Бибилиотека простых анимаций
+https://android-arsenal.com/details/1/940#!liveDemo
 
 ---------------------------------------------------------------------------
 
