@@ -1,5 +1,8 @@
 **Useful Links**
 
+Примеры приложений:
+https://codelabs.developers.google.com/
+
 Сборник библиотек
 https://android-arsenal.com/
 
