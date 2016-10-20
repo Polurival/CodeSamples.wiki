@@ -24,6 +24,10 @@ https://developer.android.com/guide/topics/resources/providing-resources.html#%2
 https://developer.android.com/guide/practices/screens_support.html
  
 ---------------------------------------------------------------------------
+
+Быстрое создание графических ресурсов от mdpi до xxhdpi:
+https://habrahabr.ru/post/231269/
+
 Подготовка изображений для разных разрешений экранов:
 https://developer.android.com/training/multiscreen/screendensities.html
 
