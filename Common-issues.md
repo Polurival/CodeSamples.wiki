@@ -30,6 +30,8 @@ https://habrahabr.ru/post/231269/
 Online Android DP / PX converter:
 http://labs.rampinteractive.co.uk/android_dp_px_calculator/
 
+How to quickly extract assets with Adobe Photoshop CS6:
+https://www.youtube.com/watch?v=bAWzs-SAa5Q
 Подготовка изображений для разных разрешений экранов:
 https://developer.android.com/training/multiscreen/screendensities.html
 
