@@ -14,6 +14,10 @@ Small introduction how to use FRP principles with RxJava library in modern Andro
 http://slides.com/yaroslavheriatovych/frponandroid
 
 ---------------------------------------------------------------------------
+DataBinding: ускоряем разработку приложений под Android:
+https://stfalcon.com/ru/blog/post/faster-android-apps-with-databinding
+
+---------------------------------------------------------------------------
 Фрагменты:
 https://developer.android.com/guide/components/fragments.html
 
