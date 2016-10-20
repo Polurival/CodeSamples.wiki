@@ -27,6 +27,8 @@ https://developer.android.com/guide/practices/screens_support.html
 
 Быстрое создание графических ресурсов от mdpi до xxhdpi:
 https://habrahabr.ru/post/231269/
+Online Android DP / PX converter:
+http://labs.rampinteractive.co.uk/android_dp_px_calculator/
 
 Подготовка изображений для разных разрешений экранов:
 https://developer.android.com/training/multiscreen/screendensities.html
