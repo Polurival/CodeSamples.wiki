@@ -18,6 +18,11 @@ DataBinding: ускоряем разработку приложений под A
 https://stfalcon.com/ru/blog/post/faster-android-apps-with-databinding
 
 ---------------------------------------------------------------------------
+Saving Android View state correctly
+http://trickyandroid.com/saving-android-view-state-correctly/
+
+---------------------------------------------------------------------------
+
 Фрагменты:
 https://developer.android.com/guide/components/fragments.html
 
