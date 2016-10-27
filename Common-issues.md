@@ -14,6 +14,9 @@ Small introduction how to use FRP principles with RxJava library in modern Andro
 http://slides.com/yaroslavheriatovych/frponandroid
 
 ---------------------------------------------------------------------------
+Dagger 2 (DI, IoC): https://habrahabr.ru/post/279125/
+
+---------------------------------------------------------------------------
 DataBinding: ускоряем разработку приложений под Android:
 https://stfalcon.com/ru/blog/post/faster-android-apps-with-databinding
 
