@@ -17,10 +17,6 @@ http://slides.com/yaroslavheriatovych/frponandroid
 Dagger 2 (DI, IoC): https://habrahabr.ru/post/279125/
 
 ---------------------------------------------------------------------------
-DataBinding: ускоряем разработку приложений под Android:
-https://stfalcon.com/ru/blog/post/faster-android-apps-with-databinding
-
----------------------------------------------------------------------------
 Saving Android View state correctly
 http://trickyandroid.com/saving-android-view-state-correctly/
 
