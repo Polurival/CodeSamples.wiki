@@ -10,6 +10,10 @@ Developer Android Training:
 https://developer.android.com/training/index.html
 
 ---------------------------------------------------------------------------
+http://stackoverflow.com/questions/26467569/intellij-idea-run-debug-just-one-file/26467671#26467671
+- How to build only one class for check java code
+
+---------------------------------------------------------------------------
 Small introduction how to use FRP principles with RxJava library in modern Android applications:
 http://slides.com/yaroslavheriatovych/frponandroid
 
