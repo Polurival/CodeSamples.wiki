@@ -14,6 +14,9 @@ Small introduction how to use FRP principles with RxJava library in modern Andro
 http://slides.com/yaroslavheriatovych/frponandroid
 
 ---------------------------------------------------------------------------
+http://learn.javascript.ru/regular-expressions-javascript - RegExp
+
+---------------------------------------------------------------------------
 Dagger 2 (DI, IoC): https://habrahabr.ru/post/279125/
 
 ---------------------------------------------------------------------------
