@@ -15,6 +15,8 @@ https://medium.com/@cesarmcferreira/speeding-up-gradle-builds-619c442113cb#.pk19
 
 Утечки памяти - https://github.com/square/leakcanary
 
+Hiding Secrets in Android Apps - https://rammic.github.io/2015/07/28/hiding-secrets-in-android-apps/
+
 ---------------------------------------------------------------------------
 A successful Git branching model - http://nvie.com/posts/a-successful-git-branching-model/
 
