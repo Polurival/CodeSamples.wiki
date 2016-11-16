@@ -10,6 +10,12 @@ Developer Android Training:
 https://developer.android.com/training/index.html
 
 ---------------------------------------------------------------------------
+Оптимизация Gradle - http://zeroturnaround.com/rebellabs/making-gradle-builds-faster/
+https://medium.com/@cesarmcferreira/speeding-up-gradle-builds-619c442113cb#.pk19imgwn
+
+Утечки памяти - https://github.com/square/leakcanary
+
+---------------------------------------------------------------------------
 http://stackoverflow.com/questions/26467569/intellij-idea-run-debug-just-one-file/26467671#26467671
 - How to build only one class for check java code
 
