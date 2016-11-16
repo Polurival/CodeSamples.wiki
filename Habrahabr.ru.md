@@ -1,0 +1,1 @@
+Укрощаем асинхронные процессы в Android с RxJava. Опыт Яндекса - https://habrahabr.ru/company/yandex/blog/311084/
