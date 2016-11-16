@@ -16,6 +16,9 @@ https://medium.com/@cesarmcferreira/speeding-up-gradle-builds-619c442113cb#.pk19
 Утечки памяти - https://github.com/square/leakcanary
 
 ---------------------------------------------------------------------------
+A successful Git branching model - http://nvie.com/posts/a-successful-git-branching-model/
+
+---------------------------------------------------------------------------
 http://stackoverflow.com/questions/26467569/intellij-idea-run-debug-just-one-file/26467671#26467671
 - How to build only one class for check java code
 
