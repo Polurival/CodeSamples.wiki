@@ -10,7 +10,7 @@ Developer Android Training:
 https://developer.android.com/training/index.html
 
 ---------------------------------------------------------------------------
-Генератор Правил Валидации (RegExp) - https://uiregex.com/ru
+Генератор Правил Валидации (RegExp) - https://uiregex.com/ru,
 https://habrahabr.ru/post/315442/
 
 ---------------------------------------------------------------------------
