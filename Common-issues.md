@@ -10,6 +10,9 @@ Developer Android Training:
 https://developer.android.com/training/index.html
 
 ---------------------------------------------------------------------------
+Генератор Правил Валидации (RegExp) - https://uiregex.com/ru
+
+---------------------------------------------------------------------------
 Оптимизация Gradle - http://zeroturnaround.com/rebellabs/making-gradle-builds-faster/
 https://medium.com/@cesarmcferreira/speeding-up-gradle-builds-619c442113cb#.pk19imgwn
 
