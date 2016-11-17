@@ -11,6 +11,7 @@ https://developer.android.com/training/index.html
 
 ---------------------------------------------------------------------------
 Генератор Правил Валидации (RegExp) - https://uiregex.com/ru
+https://habrahabr.ru/post/315442/
 
 ---------------------------------------------------------------------------
 Оптимизация Gradle - http://zeroturnaround.com/rebellabs/making-gradle-builds-faster/
