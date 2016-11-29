@@ -58,6 +58,7 @@ https://developer.android.com/guide/practices/screens_support.html
 Быстрое создание графических ресурсов от mdpi до xxhdpi:
 https://habrahabr.ru/post/231269/
 Online Android DP / PX converter:
+https://pixplicity.com/dp-px-converter/
 http://labs.rampinteractive.co.uk/android_dp_px_calculator/
 
 How to quickly extract assets with Adobe Photoshop CS6:
