@@ -81,6 +81,8 @@ https://material.google.com/style/color.html
 
 Icons Generator:
 http://romannurik.github.io/AndroidAssetStudio/index.html
+Gradient Generator:
+http://angrytools.com/gradient/
 
 Бибилиотека простых анимаций
 https://android-arsenal.com/details/1/940#!liveDemo
