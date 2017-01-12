@@ -18,6 +18,7 @@ https://habrahabr.ru/post/315442/
 https://medium.com/@cesarmcferreira/speeding-up-gradle-builds-619c442113cb#.pk19imgwn
 
 Утечки памяти - https://github.com/square/leakcanary
+Понятно - memory leak - http://www.androiddesignpatterns.com/2013/01/inner-class-handler-memory-leak.html
 
 Hiding Secrets in Android Apps - https://rammic.github.io/2015/07/28/hiding-secrets-in-android-apps/
 
