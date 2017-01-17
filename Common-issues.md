@@ -42,6 +42,12 @@ http://learn.javascript.ru/regular-expressions-javascript - RegExp
 Dagger 2 (DI, IoC): https://habrahabr.ru/post/279125/
 
 ---------------------------------------------------------------------------
+
+Загрузка данных с учетом жизненного цикла Android
+https://medium.com/google-developers/making-loading-data-on-android-lifecycle-aware-897e12760832#.kc0uyr8tl
+
+---------------------------------------------------------------------------
+
 Saving Android View state correctly
 http://trickyandroid.com/saving-android-view-state-correctly/
 
