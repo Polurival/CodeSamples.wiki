@@ -45,6 +45,7 @@ Dagger 2 (DI, IoC): https://habrahabr.ru/post/279125/
 
 Loaders and LoaderManager
 http://www.androiddesignpatterns.com/2012/07/loaders-and-loadermanager-background.html
+
 Загрузка данных с учетом жизненного цикла Android
 https://medium.com/google-developers/making-loading-data-on-android-lifecycle-aware-897e12760832#.kc0uyr8tl
 
