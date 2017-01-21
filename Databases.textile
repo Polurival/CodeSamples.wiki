@@ -1,0 +1,4 @@
+PL/SQL (postgres):
+Cursor:
+https://www.tutorialspoint.com/plsql/plsql_cursors.htm
+https://www.postgresql.org/message-id/bkpmgp$orm$1@news.hub.org
