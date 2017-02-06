@@ -5,3 +5,5 @@
 Мягкие ссылки на страже доступной памяти или как экономить память правильно - https://habrahabr.ru/post/169883/
 
 Cicerone — простая навигация в Андроид приложении - https://habrahabr.ru/company/mobileup/blog/314838/
+
+Dagger 2. Часть первая. Основы, создание графа зависимостей, Scopes - https://habrahabr.ru/post/279125/
