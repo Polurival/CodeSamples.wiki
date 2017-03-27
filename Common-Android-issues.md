@@ -17,6 +17,8 @@ https://habrahabr.ru/post/315442/
 Оптимизация Gradle - http://zeroturnaround.com/rebellabs/making-gradle-builds-faster/
 https://medium.com/@cesarmcferreira/speeding-up-gradle-builds-619c442113cb#.pk19imgwn
 
+Оптимизация размера apk файла - https://medium.com/@kevalpatel2106/how-you-can-decrease-application-size-by-60-in-only-5-minutes-47eff3e7874e#.w71537ibb
+
 Утечки памяти - https://github.com/square/leakcanary
 Понятно - memory leak - http://www.androiddesignpatterns.com/2013/01/inner-class-handler-memory-leak.html
 
