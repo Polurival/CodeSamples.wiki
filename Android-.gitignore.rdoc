@@ -1,4 +1,4 @@
-### Android ###
+(({### Android ###
 # Built application files
 *.apk
 *.ap_
@@ -73,4 +73,4 @@ fabric.properties
 
 # *.iml
 # modules.xml
-# *.ipr
+# *.ipr}))
